@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/ishi-vibecode/static/css/main.fbdd1c64.css",
+    "main.js": "/ishi-vibecode/static/js/main.8c3e35fe.js",
+    "static/js/453.7c2f868a.chunk.js": "/ishi-vibecode/static/js/453.7c2f868a.chunk.js",
+    "index.html": "/ishi-vibecode/index.html",
+    "main.fbdd1c64.css.map": "/ishi-vibecode/static/css/main.fbdd1c64.css.map",
+    "main.8c3e35fe.js.map": "/ishi-vibecode/static/js/main.8c3e35fe.js.map",
+    "453.7c2f868a.chunk.js.map": "/ishi-vibecode/static/js/453.7c2f868a.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.fbdd1c64.css",
+    "static/js/main.8c3e35fe.js"
+  ]
+}
